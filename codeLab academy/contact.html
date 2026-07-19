@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — CodeDevs Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="./index.html" class="brand">
+          <span class="brand-mark">CDs</span>
+          <span class="brand-name">CodeDevs<span>Academy</span></span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Primary">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./courses.html">Courses</a></li>
+            <li><a href="./index.html#features">Features</a></li>
+            <li><a href="./contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="./courses.html" class="btn btn-primary header-cta"
+          >Explore Courses →</a
+        >
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <span class="eyebrow eyebrow--on-dark">Get in Touch</span>
+          <h1>Let us help you select the right learning path.</h1>
+          <p>
+            Complete the form and tell us about your current level, preferred
+            course, and learning goal.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="contact-grid">
+            <aside class="contact-info-card">
+              <span class="eyebrow eyebrow--on-dark">Contact Information</span>
+              <h3>Talk with our academic support team.</h3>
+              <p>
+                We normally respond during official working hours and help
+                students select suitable practical modules.
+              </p>
+
+              <ul class="info-list">
+                <li>
+                  <span class="icon-circle" aria-hidden="true">@</span>
+                  <span>
+                    <span class="label">Email</span>
+                    support@codelab.edu
+                  </span>
+                </li>
+                <li>
+                  <span class="icon-circle" aria-hidden="true">☎</span>
+                  <span>
+                    <span class="label">Telephone</span>
+                    +93 786 786 786
+                  </span>
+                </li>
+                <li>
+                  <span class="icon-circle" aria-hidden="true">◈</span>
+                  <span>
+                    <span class="label">Location</span>
+                    Kabul, Afghanistan
+                  </span>
+                </li>
+                <li>
+                  <span class="icon-circle" aria-hidden="true">◷</span>
+                  <span>
+                    <span class="label">Working Hours</span>
+                    Saturday–Thursday, 8:00–16:00
+                  </span>
+                </li>
+              </ul>
+            </aside>
+
+            <section class="contact-form-card" aria-labelledby="form-heading">
+              <span class="eyebrow">Student Enquiry</span>
+              <h2 id="form-heading">Send us a message</h2>
+              <p class="form-note">
+                Fields marked with an asterisk are required.
+              </p>
+
+              <form action="#" method="post" novalidate>
+                <div class="form-grid">
+                  <div class="form-field half">
+                    <label for="first-name">First Name *</label>
+                    <input
+                      type="text"
+                      id="first-name"
+                      name="first-name"
+                      required
+                    />
+                  </div>
+                  <div class="form-field half">
+                    <label for="last-name">Last Name *</label>
+                    <input
+                      type="text"
+                      id="last-name"
+                      name="last-name"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-field half">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required />
+                  </div>
+                  <div class="form-field half">
+                    <label for="course">Preferred Course</label>
+                    <select id="course" name="course">
+                      <option value="">Select a course</option>
+                      <option value="html-foundations">HTML Foundations</option>
+                      <option value="css-essentials">CSS Essentials</option>
+                      <option value="flexbox-grid">Flexbox &amp; Grid</option>
+                      <option value="responsive-design">
+                        Responsive Design
+                      </option>
+                      <option value="css-components">CSS Components</option>
+                      <option value="ui-animation">UI Animation</option>
+                    </select>
+                  </div>
+
+                  <div class="form-field full">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required></textarea>
+                  </div>
+                </div>
+
+                <label class="form-consent" for="consent">
+                  <input type="checkbox" id="consent" name="consent" required />
+                  I confirm that the information provided is correct and may be
+                  used to respond to this enquiry.
+                </label>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                  Submit Enquiry →
+                </button>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 CodeDevs Academy. Designed for CSS practical examination.</p>
+        <div class="social-list">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const navToggle = document.getElementById("nav-toggle");
+      const mainNav = document.getElementById("main-nav");
+      navToggle.addEventListener("click", () => {
+        const isOpen = mainNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", isOpen);
+      });
+    </script>
+  </body>
+</html>

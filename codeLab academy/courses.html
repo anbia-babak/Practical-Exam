@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Courses — CodeDevs Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="./index.html" class="brand">
+          <span class="brand-mark">CDs</span>
+          <span class="brand-name">CodeDevs<span>Academy</span></span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Primary">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./courses.html" aria-current="page">Courses</a></li>
+            <li><a href="./index.html#features">Features</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="./contact.html" class="btn btn-primary header-cta"
+          >Join Today →</a
+        >
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <span class="eyebrow eyebrow--on-dark">Course Catalog</span>
+          <h1>Choose a practical course and start building.</h1>
+          <p>
+            Explore beginner, intermediate, and advanced web development courses
+            with project-based assessment.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div
+              class="tabs"
+              role="tablist"
+              aria-label="Filter courses by level"
+            >
+              <button
+                class="tab-btn is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                All Courses
+              </button>
+              <button
+                class="tab-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+              >
+                Beginner
+              </button>
+              <button
+                class="tab-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+              >
+                Intermediate
+              </button>
+              <button
+                class="tab-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+              >
+                Advanced
+              </button>
+            </div>
+            <input
+              type="search"
+              class="search-field"
+              placeholder="Search courses…"
+              aria-label="Search courses"
+            />
+          </div>
+
+          <div class="course-grid">
+            <article class="course-card">
+              <div class="course-thumb grad-blue">
+                <span class="level-badge">Beginner</span>
+              </div>
+              <div class="course-body">
+                <h3>HTML Foundations</h3>
+                <p>
+                  Semantic structure, accessible forms, tables, multimedia, and
+                  page organization.
+                </p>
+                <div class="course-meta">
+                  <span>12 Lessons</span>
+                  <span>4 Weeks</span>
+                </div>
+                <div class="course-footer">
+                  <span class="price is-free">Free</span>
+                  <a href="#" class="view-link">View Course →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb grad-teal">
+                <span class="level-badge">Beginner</span>
+              </div>
+              <div class="course-body">
+                <h3>CSS Essentials</h3>
+                <p>
+                  Selectors, box model, typography, colors, spacing,
+                  positioning, and reusable classes.
+                </p>
+                <div class="course-meta">
+                  <span>16 Lessons</span>
+                  <span>5 Weeks</span>
+                </div>
+                <div class="course-footer">
+                  <span class="price">$18</span>
+                  <a href="#" class="view-link">View Course →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb grad-purple">
+                <span class="level-badge">Intermediate</span>
+              </div>
+              <div class="course-body">
+                <h3>Flexbox &amp; Grid</h3>
+                <p>
+                  Create responsive page structures using modern alignment,
+                  tracks, gaps, and wrapping.
+                </p>
+                <div class="course-meta">
+                  <span>14 Lessons</span>
+                  <span>4 Weeks</span>
+                </div>
+                <div class="course-footer">
+                  <span class="price">$24</span>
+                  <a href="#" class="view-link">View Course →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb grad-blue">
+                <span class="level-badge">Intermediate</span>
+              </div>
+              <div class="course-body">
+                <h3>Responsive Design</h3>
+                <p>
+                  Build mobile-first interfaces with media queries, fluid units,
+                  and flexible components.
+                </p>
+                <div class="course-meta">
+                  <span>15 Lessons</span>
+                  <span>5 Weeks</span>
+                </div>
+                <div class="course-footer">
+                  <span class="price">$26</span>
+                  <a href="#" class="view-link">View Course →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb grad-teal">
+                <span class="level-badge">Advanced</span>
+              </div>
+              <div class="course-body">
+                <h3>CSS Components</h3>
+                <p>
+                  Design cards, navigation bars, modal layouts, badges,
+                  dashboards, and form systems.
+                </p>
+                <div class="course-meta">
+                  <span>18 Lessons</span>
+                  <span>6 Weeks</span>
+                </div>
+                <div class="course-footer">
+                  <span class="price">$32</span>
+                  <a href="#" class="view-link">View Course →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb grad-purple">
+                <span class="level-badge">Advanced</span>
+              </div>
+              <div class="course-body">
+                <h3>UI Animation</h3>
+                <p>
+                  Use transitions, transforms, keyframes, hover states, and
+                  micro-interactions effectively.
+                </p>
+                <div class="course-meta">
+                  <span>10 Lessons</span>
+                  <span>3 Weeks</span>
+                </div>
+                <div class="course-footer">
+                  <span class="price">$20</span>
+                  <a href="#" class="view-link">View Course →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 CodeDevs Academy. Designed for CSS practical examination.</p>
+        <div class="social-list">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const navToggle = document.getElementById("nav-toggle");
+      const mainNav = document.getElementById("main-nav");
+      navToggle.addEventListener("click", () => {
+        const isOpen = mainNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", isOpen);
+      });
+
+      const tabs = document.querySelectorAll(".tab-btn");
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => {
+            t.classList.remove("is-active");
+            t.setAttribute("aria-selected", "false");
+          });
+          tab.classList.add("is-active");
+          tab.setAttribute("aria-selected", "true");
+        });
+      });
+    </script>
+  </body>
+</html>

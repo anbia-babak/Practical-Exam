@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeDevs Academy — Practical Web Development Courses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="./index.html" class="brand">
+          <span class="brand-mark">CDs</span>
+          <span class="brand-name">CodeDevs<span>Academy</span></span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Primary">
+          <ul>
+            <li><a href="./index.html" aria-current="page">Home</a></li>
+            <li><a href="./courses.html">Courses</a></li>
+            <li><a href="./index.html#features">Features</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="./courses.html" class="btn btn-primary header-cta"
+          >Explore Courses →</a
+        >
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="home-hero">
+        <span class="blob blob-1" aria-hidden="true"></span>
+        <span class="blob blob-2" aria-hidden="true"></span>
+
+        <div class="container">
+          <div class="home-hero-copy">
+            <span class="eyebrow">Practical Learning Platform</span>
+            <h1>
+              Build skills that turn ideas into
+              <span class="accent">real products.</span>
+            </h1>
+            <p>
+              Learn modern web development through short lessons, practical
+              challenges, and portfolio-ready projects designed for university
+              students.
+            </p>
+
+            <div class="hero-actions">
+              <a href="courses.html" class="btn btn-primary">Start Learning</a>
+              <a href="index.html#features" class="btn btn-secondary"
+                >View Features</a
+              >
+            </div>
+
+            <div class="stat-row">
+              <div><strong>40+</strong><span>Practical lessons</span></div>
+              <div><strong>12</strong><span>Complete projects</span></div>
+              <div><strong>4.9/5</strong><span>Student rating</span></div>
+            </div>
+          </div>
+
+          <div class="home-hero-visual">
+            <div class="dashboard-card">
+              <div class="floating-pill">
+                Weekly progress
+                <strong>+18% improved</strong>
+              </div>
+
+              <div class="dash-top">
+                <div class="welcome">
+                  <span>Welcome back</span>
+                  <strong>Student Dashboard</strong>
+                </div>
+                <div class="avatar-stack" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+
+              <div class="progress-block">
+                <div class="progress-label">
+                  <span>CSS Mastery</span>
+                  <span>76%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill"></div>
+                </div>
+              </div>
+
+              <div class="metric-grid">
+                <div class="metric-tile">
+                  <span>Completion</span>
+                  <strong>18 Lessons</strong>
+                </div>
+                <div class="metric-tile">
+                  <span>Current streak</span>
+                  <strong>9 Days</strong>
+                </div>
+                <div class="metric-tile">
+                  <span>Projects</span>
+                  <strong>6 Submitted</strong>
+                </div>
+                <div class="metric-tile">
+                  <span>Certificates</span>
+                  <strong>2 Earned</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Why Students Choose Us</span>
+            <h2>Practice-first learning with a clear path.</h2>
+            <p>
+              Each module combines concise explanations with visual examples and
+              practical coding work.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="feature-card">
+              <span class="feature-index">01</span>
+              <h3>Structured Lessons</h3>
+              <p>
+                Follow a logical sequence from basic HTML to responsive layouts
+                and advanced CSS components.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-index">02</span>
+              <h3>Real Projects</h3>
+              <p>
+                Build landing pages, dashboards, forms, and portfolio websites
+                based on realistic requirements.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-index">03</span>
+              <h3>Visible Progress</h3>
+              <p>
+                Track completed lessons, project submissions, learning streaks,
+                and practical achievements.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 CodeDevs Academy. Designed for CSS practical examination.</p>
+        <div class="social-list">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const navToggle = document.getElementById("nav-toggle");
+      const mainNav = document.getElementById("main-nav");
+      navToggle.addEventListener("click", () => {
+        const isOpen = mainNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", isOpen);
+      });
+    </script>
+  </body>
+</html>
